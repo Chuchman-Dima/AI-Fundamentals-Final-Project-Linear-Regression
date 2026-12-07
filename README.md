@@ -62,17 +62,17 @@ If you prefer to run the code directly on your machine, follow these steps:
 
 1. **Clone the repo:**
    ```bash
-   git clone https://github.com/Chuchman-Dima/Final-project.git
+   git clone https://github.com/Chuchman-Dima/AI-Fundamentals-Final-Project-Linear-Regression.git
    ```
 
 2. **Navigate to the app folder:**
    ```bash
-   cd Final-project/src/task-initial
+   cd AI-Fundamentals-Final-Project-Linear-Regression/src/task-initial
    ```
 
 3. **Install dependencies:**
    ```bash
-   pip install -r requirements.txt
+   pip install -r ../../requirements.txt
    ```
 
 4. **Train the model (if needed):**
